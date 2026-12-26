@@ -64,5 +64,133 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GMapsScraper is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://gmapsscraper.app
+GMapsScraper provides a web‑based service and API that scrapes public Google Maps business listings and exports the data as CSV, Excel or JSON. Users can specify keywords, locations and filters to collect business names, addresses, phone numbers, websites and ratings. The platform offers a free tier with up to 1,000 results per month and paid plans starting at $19 for larger volumes. It runs the scraping on its own cloud servers, avoiding the need for users to manage proxies or code, and includes tools such as a Place ID finder and email extractor. The service is not affiliated with Google and explicitly states it operates independently.
+
+**Areas:** Company · Data Scraping · Business Leads · Google Maps · API
+
+## GMapsScraper on APIs.io
+
+Everything profiled for GMapsScraper is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gmapsscraper-app/](https://apis.io/providers/gmapsscraper-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [GMapsScraper API](https://apis.io/apis/gmapsscraper-app/gmapsscraper-api/) — Provides REST endpoints to search Google Maps business listings and retrieve data such as name, phone, website, rating, and place ID. Free tier allows 1,000…
+- [GMapsScraper API](https://apis.io/apis/gmapsscraper-app/gmapsscraper-app-api/) — GMapsScraper API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-25); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV1EmailsResponse](https://apis.io/schemas/gmapsscraper-app/gmapsscraper-app-get-api-v1-emails-response/)
+- [GetApiV1PlaceIdResponse](https://apis.io/schemas/gmapsscraper-app/gmapsscraper-app-get-api-v1-place-id-response/)
+- [GetApiV1PlacesPlaceidResponse](https://apis.io/schemas/gmapsscraper-app/gmapsscraper-app-get-api-v1-places-placeid-response/)
+- [GetApiV1SearchJobsIdResponse](https://apis.io/schemas/gmapsscraper-app/gmapsscraper-app-get-api-v1-search-jobs-id-response/)
+- [PostApiV1SearchJobsRequest](https://apis.io/schemas/gmapsscraper-app/gmapsscraper-app-post-api-v1-search-jobs-request/)
+- [PostApiV1SearchJobsResponse](https://apis.io/schemas/gmapsscraper-app/gmapsscraper-app-post-api-v1-search-jobs-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Gmapsscraper App Context](https://apis.io/jsonld/gmapsscraper-app/gmapsscraper-app-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [GMapsScraper API Rules](https://apis.io/rules/gmapsscraper-app/gmapsscraper-app-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [GMapsScraper Domain Security](https://apis.io/security/gmapsscraper-app/gmapsscraper-app-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [GMapsScraper Plans Pricing](https://apis.io/plans/gmapsscraper-app/gmapsscraper-app-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://gmapsscraper.app)
+- [Documentation](https://gmapsscraper.app/api/)
+- [Pricing](https://gmapsscraper.app/pricing/)
+- [Blog](https://gmapsscraper.app/blog/)
+- [Terms of service](https://gmapsscraper.app/terms/)
+- [Privacy policy](https://gmapsscraper.app/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 44.7** — developing · rubric 0.43.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 63.3 |
+| Contract quality | 60.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 11.6 |
+| Access clarity | 59.1 |
+
+**Agent readiness 19.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 13.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gmapsscraper-app/](https://apis.io/providers/gmapsscraper-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for GMapsScraper: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/gmapsscraper-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
